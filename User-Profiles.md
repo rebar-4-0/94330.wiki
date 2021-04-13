@@ -1,1 +1,9 @@
-User 1
+# User 1
+- Occupation
+- Location
+- Age
+- Skills
+
+### About
+### Needs
+### Pain points
